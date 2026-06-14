@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Casa Salvia | Private Dining Evening</title>
+  <meta name="description" content="Casa Salvia — მშვიდი იტალიური საღამო, სეზონური მენიუ, ღვინო და მუსიკა. 27 სექტემბერი, 19:30, Tbilisi." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Noto+Sans+Georgian:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div id="cursor-dot"></div>
+  <div id="cursor-ring"></div>
+  <div id="progress-bar"></div>
+
+  <audio id="bgMusic" loop preload="auto">
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+
+  <header class="topbar" aria-label="Website controls">
+    <a class="brand-mark" href="#home" aria-label="Casa Salvia">Casa Salvia</a>
+
+    <div class="top-actions">
+      <div class="lang-switch" aria-label="Language switcher">
+        <button class="lang-btn active" type="button" data-lang="ka">ქარ</button>
+        <button class="lang-btn" type="button" data-lang="it">ITA</button>
+      </div>
+
+      <button class="sound-btn" id="soundBtn" type="button" aria-label="Toggle music">
+        <span class="sound-label" data-ka="მუსიკა" data-it="musica">მუსიკა</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow"
+           data-ka="Private Dining Experience"
+           data-it="Esperienza privata">
+          Private Dining Experience
+        </p>
+
+        <h1>Casa Salvia</h1>
+
+        <p class="hero-subtitle"
+           data-ka="Seasonal Italian Cuisine · Wine · Slow Evenings"
+           data-it="Cucina italiana stagionale · vino · serate lente">
+          Seasonal Italian Cuisine · Wine · Slow Evenings
+        </p>
+
+        <div class="hero-meta" role="list">
+          <span role="listitem" data-ka="27 სექტემბერი" data-it="27 settembre">27 სექტემბერი</span>
+          <span role="listitem">19:30</span>
+          <span role="listitem">Tbilisi</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue"
+         href="#invitation"
+         data-ka="მოწვევა"
+         data-it="invito">
+        მოწვევა
+      </a>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- INVITATION -->
+    <section class="intro-section" id="invitation">
+      <div class="intro-text reveal">
+        <p class="eyebrow"
+           data-ka="მოწვევა"
+           data-it="Invito">
+          მოწვევა
+        </p>
+
+        <h2
+          data-ka="საღამო, რომელიც ნელა იწყება."
+          data-it="Una serata che inizia lentamente.">
+          საღამო, რომელიც ნელა იწყება.
+        </h2>
+
+        <p
+          data-ka="გიწვევთ Casa Salvia-ს დახურულ საღამოზე — სეზონური იტალიური მენიუს, რბილი ღვინისა და მშვიდი მუსიკის თანხლებით."
+          data-it="Ti invitiamo a una serata privata da Casa Salvia — con menu italiano stagionale, vino morbido e musica leggera.">
+          გიწვევთ Casa Salvia-ს დახურულ საღამოზე — სეზონური იტალიური მენიუს, რბილი ღვინისა და მშვიდი მუსიკის თანხლებით.
+        </p>
+
+        <p
+          data-ka="ეს იქნება პატარა შეხვედრა კარგი გემოსთვის, საუბრისთვის და იმ ატმოსფეროსთვის, რომელიც სადილს განსაკუთრებულ მოგონებად აქცევს."
+          data-it="Sarà un piccolo incontro dedicato al gusto, alla conversazione e a quell’atmosfera che trasforma la cena in un ricordo speciale.">
+          ეს იქნება პატარა შეხვედრა კარგი გემოსთვის, საუბრისთვის და იმ ატმოსფეროსთვის, რომელიც სადილს განსაკუთრებულ მოგონებად აქცევს.
+        </p>
+      </div>
+
+      <div class="intro-visual reveal reveal-delay-1" aria-hidden="true">
+        <div class="photo-frame"></div>
+      </div>
+    </section>
+
+    <!-- QUOTE -->
+    <section class="quote-section" id="quote">
+      <div class="quote-card reveal">
+        <p
+          data-ka="თბილი სინათლე, სალბის არომატი და საღამო, რომელიც ჩუმად რჩება მეხსიერებაში."
+          data-it="Luce calda, profumo di salvia e una serata che resta in silenzio nella memoria.">
+          თბილი სინათლე, სალბის არომატი და საღამო, რომელიც ჩუმად რჩება მეხსიერებაში.
+        </p>
+      </div>
+    </section>
+
+    <!-- PROGRAM -->
+    <section class="program-section" id="program">
+      <div class="program-copy reveal">
+        <p class="eyebrow"
+           data-ka="პროგრამა"
+           data-it="Programma">
+          პროგრამა
+        </p>
+
+        <h2
+          data-ka="საღამოს მშვიდი რიტმი."
+          data-it="Il ritmo calmo della serata.">
+          საღამოს მშვიდი რიტმი.
+        </h2>
+
+        <p
+          data-ka="დაგეგმილია მსუბუქად — ისე, რომ მთავარ როლში დარჩეს გემო, საუბარი და ატმოსფერო."
+          data-it="Pensato con leggerezza — lasciando spazio al gusto, alla conversazione e all’atmosfera.">
+          დაგეგმილია მსუბუქად — ისე, რომ მთავარ როლში დარჩეს გემო, საუბარი და ატმოსფერო.
+        </p>
+      </div>
+
+      <div class="program-list reveal reveal-delay-1">
+        <article>
+          <time>19:30</time>
+          <div>
+            <h3 data-ka="Aperitivo" data-it="Aperitivo">Aperitivo</h3>
+            <p data-ka="პირველი ჭიქა, მსუბუქი მისალმება და საღამოს დასაწყისი." data-it="Il primo calice, un’accoglienza leggera e l’inizio della serata.">
+              პირველი ჭიქა, მსუბუქი მისალმება და საღამოს დასაწყისი.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>20:00</time>
+          <div>
+            <h3 data-ka="Seasonal Menu" data-it="Menu stagionale">Seasonal Menu</h3>
+            <p data-ka="Casa Salvia-ს სეზონური კერძების მშვიდი პრეზენტაცია." data-it="Una presentazione delicata dei piatti stagionali di Casa Salvia.">
+              Casa Salvia-ს სეზონური კერძების მშვიდი პრეზენტაცია.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>21:00</time>
+          <div>
+            <h3 data-ka="Dinner" data-it="Cena">Dinner</h3>
+            <p data-ka="ვახშამი, ღვინო და რბილი მუსიკა." data-it="Cena, vino e musica leggera.">
+              ვახშამი, ღვინო და რბილი მუსიკა.
+            </p>
+          </div>
+        </article>
+
+        <article>
+          <time>22:30</time>
+          <div>
+            <h3 data-ka="Dolce" data-it="Dolce">Dolce</h3>
+            <p data-ka="დესერტი და საღამოს ნაზი დასასრული." data-it="Dolce e una chiusura morbida della serata.">
+              დესერტი და საღამოს ნაზი დასასრული.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="divider" aria-hidden="true"><span></span></div>
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu">
+      <div class="menu-image reveal" aria-hidden="true"></div>
+
+      <div class="menu-content reveal reveal-delay-1">
+        <p class="eyebrow"
+           data-ka="მენიუ"
+           data-it="Menu">
+          მენიუ
+        </p>
+
+        <h2
+          data-ka="Seasonal Italian."
+          data-it="Italiano stagionale.">
+          Seasonal Italian.
+        </h2>
+
+        <p
+          data-ka="სეზონური ინგრედიენტები, მსუბუქი ტექსტურები და იტალიური სამზარეულოს მშვიდი ხასიათი."
+          data-it="Ingredienti stagionali, texture leggere e il carattere calmo della cucina italiana.">
+          სეზონური ინგრედიენტები, მსუბუქი ტექსტურები და იტალიური სამზარეულოს მშვიდი ხასიათი.
+        </p>
+
+        <div class="dish-lines" role="list">
+          <span role="listitem" data-ka="Aperitivo · Antipasti" data-it="Aperitivo · Antipasti">
+            Aperitivo · Antipasti
+          </span>
+          <span role="listitem" data-ka="Pasta Fresca" data-it="Pasta Fresca">
+            Pasta Fresca
+          </span>
+          <span role="listitem" data-ka="Wine Pairing" data-it="Abbinamento vini">
+            Wine Pairing
+          </span>
+          <span role="listitem" data-ka="Dolce" data-it="Dolce">
+            Dolce
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DETAILS -->
+    <section class="details-section" id="details">
+      <div class="details-card reveal">
+        <p class="eyebrow"
+           data-ka="დეტალები"
+           data-it="Dettagli">
+          დეტალები
+        </p>
+
+        <h2
+          data-ka="Casa Salvia Evening"
+          data-it="Serata Casa Salvia">
+          Casa Salvia Evening
+        </h2>
+
+        <div class="details-grid">
+          <div>
+            <span data-ka="თარიღი" data-it="Data">თარიღი</span>
+            <strong data-ka="27 სექტემბერი, 2026" data-it="27 settembre 2026">
+              27 სექტემბერი, 2026
+            </strong>
+          </div>
+
+          <div>
+            <span data-ka="დრო" data-it="Ora">დრო</span>
+            <strong>19:30</strong>
+          </div>
+
+          <div>
+            <span data-ka="ლოკაცია" data-it="Luogo">ლოკაცია</span>
+            <strong>Casa Salvia · Tbilisi</strong>
+          </div>
+
+          <div>
+            <span data-ka="Dress Code" data-it="Dress Code">Dress Code</span>
+            <strong data-ka="Soft elegant" data-it="Soft elegant">
+              Soft elegant
+            </strong>
+          </div>
+        </div>
+
+        <div class="details-actions">
+          <a href="https://www.instagram.com/casafiorirestaurant/"
+             target="_blank"
+             rel="noopener"
+             data-ka="Instagram"
+             data-it="Instagram">
+            Instagram
+          </a>
+
+          <a href="https://www.google.com/calendar/render?action=TEMPLATE&text=Casa%20Salvia%20Evening&dates=20260927T153000Z/20260927T190000Z&details=Casa%20Salvia%20private%20dining%20evening.&location=Casa%20Salvia%2C%20Tbilisi"
+             target="_blank"
+             rel="noopener"
+             data-ka="Calendar-ში შენახვა"
+             data-it="Aggiungi al calendar">
+            Calendar-ში შენახვა
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP -->
+    <section class="closing-section" id="rsvp">
+      <div class="closing-content reveal">
+        <p class="eyebrow"
+           data-ka="RSVP"
+           data-it="RSVP">
+          RSVP
+        </p>
+
+        <h2
+          data-ka="დაგვიდასტურეთ."
+          data-it="Conferma la presenza.">
+          დაგვიდასტურეთ.
+        </h2>
+
+        <p
+          data-ka="გთხოვთ, შეავსოთ ფორმა 20 სექტემბრამდე."
+          data-it="Ti chiediamo di confermare entro il 20 settembre.">
+          გთხოვთ, შეავსოთ ფორმა 20 სექტემბრამდე.
+        </p>
+
+        <form id="rsvpForm" novalidate>
+          <input type="text" name="name" placeholder="სახელი" required autocomplete="name" />
+
+          <input type="tel" name="phone" placeholder="ტელეფონი" required autocomplete="tel" />
+
+          <select name="response" required>
+            <option value="" data-ka="პასუხი" data-it="Risposta">პასუხი</option>
+            <option value="yes" data-ka="მოვალ" data-it="Parteciperò">მოვალ</option>
+            <option value="no" data-ka="ვერ მოვალ" data-it="Non potrò">ვერ მოვალ</option>
+          </select>
+
+          <textarea name="message" rows="3" placeholder="შეტყობინება"></textarea>
+
+          <button type="submit" data-ka="დადასტურება" data-it="Conferma">
+            დადასტურება
+          </button>
+        </form>
+
+        <p class="success"
+           id="successMsg"
+           data-ka="მადლობა. თქვენი პასუხი მიღებულია."
+           data-it="Grazie. La tua risposta è stata ricevuta.">
+          მადლობა. თქვენი პასუხი მიღებულია.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>
+      Created by
+      <a href="https://digitalinvitee.github.io/invite-website/" target="_blank" rel="noopener">
+        INVITÉ
+      </a>
+    </p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
